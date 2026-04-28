@@ -24,7 +24,7 @@ class Program
         string homeDir = Environment.GetFolderPath(Environment.SpecialFolder.UserProfile);
 
         // Udskriv resultatet iht. opgavebeskrivelsen 
-        Console.WriteLine($"Din OS: {osName}.");
-        Console.WriteLine($"Din home directory er: {homeDir}");
+        Console.WriteLine($"Dit OS: {osName}.");
+        Console.WriteLine($"Dit home directory: {homeDir}");
     }
 }
